@@ -1,4 +1,4 @@
-1RM Calculator
+## 1RM Calculator
 
 ![alt text](f88f14e4-b50d-418f-8d06-99179dca1f0f.png)
 
