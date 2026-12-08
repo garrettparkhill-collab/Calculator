@@ -6,7 +6,7 @@ Epley formula, rounding to 2.5 kg
 
 ## How to Run
 
-#### Option 1: Download the app (Windows)
+### Option 1: Download the app (Windows)
 1. Go to [Releases] (https://github.com/garrettparkhill-collab/reponame/releases) page.
 2. Download `1RM Calculator.exe`.
 Double click to open. If Windows shows a warning, click **More Info**, then **Run anyway**.
